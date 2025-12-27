@@ -1,0 +1,9 @@
+# Service Account credentials (보안상 Git에 올리지 않음)
+service_account.json
+
+# Local data files
+*.json
+*.png
+token.pickle
+credentials.json
+

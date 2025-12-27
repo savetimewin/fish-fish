@@ -1,0 +1,46 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# VS/MD/Code
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity Generated/Crash
+sysinfo.txt
+[Mm]ono_crash*
+UpgradeLog*.htm
+EditorInstance.json
+EditorOnlyScriptingSettings.json
+
+# Recovery/Backups
+Assets/_Recovery/
+My project/
+
+# Meta files for ignored files (optional but good practice)
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
